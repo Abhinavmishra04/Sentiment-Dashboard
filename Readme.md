@@ -168,9 +168,20 @@ This reflects real-world usage where pretrained models are fine-tuned or directl
 
 This project is designed to demonstrate practical NLP skills, clean code structure, and real-world ML workflows rather than just model accuracy.
 
-Run it from the repository root:
+Run the Streamlit app from the repository root:
 
 ```powershell
 python -m pip install -r requirements.txt
 python -m streamlit run Frontend/main.py
 ```
+
+## Browser app and Vercel
+
+The Vercel version is a browser-based app built with Vite. It runs the pretrained sentiment model on the visitor's device; the first analysis downloads the model files from Hugging Face. Uploaded CSV data stays in the browser.
+
+```bash
+npm install
+npm run dev
+```
+
+Vercel can deploy this repository from its root using the default Vite build (`npm run build`, output `dist`). The original Streamlit app remains available under `Frontend/` for Streamlit hosting.
