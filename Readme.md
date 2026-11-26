@@ -167,3 +167,10 @@ This reflects real-world usage where pretrained models are fine-tuned or directl
 ---
 
 This project is designed to demonstrate practical NLP skills, clean code structure, and real-world ML workflows rather than just model accuracy.
+
+Run it from the repository root:
+
+```powershell
+python -m pip install -r requirements.txt
+python -m streamlit run Frontend/main.py
+```
